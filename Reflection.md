@@ -41,6 +41,6 @@ f.close()
 os.system("cp -f /usr/local/sbin/drop.xml /etc/firewalld/zones")
 os.system("systemctl reload firewalld")
 ```
-which generates the /etc/firewalld/zones/public.xml file and then reloads it. This redlined the CPU for hours without ever returning. The Firewalls mailing list said XML files more than 25k lines would fail. We verified that...
-* Finally we discovered ipset which did the trick. It effectively uses a single iptables rule.
+which generates the `/etc/firewalld/zones/public.xml` file and then reloads it. This redlined the CPU for hours without ever returning. The Firewalls mailing list said XML files more than 25k lines would fail. We verified that...
+* Finally we discovered `ipset` which did the trick. It effectively uses a single iptables rule.
 * So we did get a get bogged down coding failed solutions but we believe that is a realistic scenario. Something we will all run into in the workforce. The goal is to fail fast, move on without getting too bogged down.
