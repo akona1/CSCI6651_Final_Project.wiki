@@ -81,4 +81,4 @@ We ended up using ipset instead of this method but here's how to deny on IP on t
 firewall-cmd --zone=drop --add-source=IPADDR/32
 ```
 
-Next: [Client Configuration](https://github.com/raliw1/CSCI-6651/wiki/Client-Configuration)
+Next: [Client Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Client-Configuration)
