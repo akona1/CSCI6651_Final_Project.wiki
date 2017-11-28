@@ -49,4 +49,4 @@ sqlite>
 The decision to use a database instead of a flat text file was to give us flexibility on the client side. i.e., some clients might only want to block IP's seen in the wild over the last 30 days.
 
 
-Next: [HoneyPot Configuration](https://github.com/raliw1/CSCI-6651/wiki/HoneyPot-Configuration)
+Next: [HoneyPot Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/HoneyPot-Configuration)
