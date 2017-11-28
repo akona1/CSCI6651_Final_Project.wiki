@@ -14,7 +14,7 @@ Verify active zone:
 ```
 $ sudo firewall-cmd --get-active-zones
 ```
-
+Next: [Client Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Client-Configuration)
 ## Remove unneeded rules
 Remove dhcpv6-client rule since we do not need it: 
 ```
