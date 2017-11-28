@@ -38,3 +38,5 @@ listening on enp0s8, link-type EN10MB (Ethernet), capture size 262144 bytes
 ```
 
 Note that all of the ipset rules were created programatically by fw_update3.py . We discovered ipset [here](https://forum.linode.com/viewtopic.php?t=13634&p=70521).
+
+Next: [Operation](https://github.com/akona1/CSCI6651_Final_Project/wiki/Operation)
