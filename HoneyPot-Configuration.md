@@ -89,4 +89,4 @@ $ sudo yum -y install python36u-pip
 $ sudo yum -y install python36u-devel
 ```
 
-Next: [Firewalld Configuration](https://github.com/raliw1/CSCI-6651/wiki/Firewalld-Configuration)
+Next: [Firewalld Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Firewalld-Configuration)
