@@ -2,6 +2,6 @@
 * [Architecture](https://github.com/akona1/CSCI6651_Final_Project/wiki/Architecture)
 * [HoneyPot Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/HoneyPot-Configuration)
 * [Firewalld Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Firewalld-Configuration)
-* [ipset notes](https://github.com/akona1/CSCI6651_Final_Project/wiki/ipset)
 * [Client Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Client-Configuration)
+* [ipset notes](https://github.com/akona1/CSCI6651_Final_Project/wiki/ipset)
 * [Operation](https://github.com/akona1/CSCI6651_Final_Project/wiki/Operation)
