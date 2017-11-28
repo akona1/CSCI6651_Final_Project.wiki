@@ -1,6 +1,6 @@
 # Architecture
 
-![Diagram 1](https://github.com/raliw1/CSCI-6651/blob/master/Diagram1.png)
+![Diagram 1](https://github.com/akona1/CSCI-6651_Final_Project/blob/master/Diagram1.png)
 
 Our solution consists of the following programs:
 
