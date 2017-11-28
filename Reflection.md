@@ -42,7 +42,7 @@ os.system("cp -f /usr/local/sbin/drop.xml /etc/firewalld/zones")
 os.system("systemctl reload firewalld")
 ```
 which generates the `/etc/firewalld/zones/public.xml` file and then reloads it. This redlined the client's CPU for hours without ever returning. The Firewalld mailing list said XML files more than 25k lines would fail. We verified that...
-* Finally we discovered `ipset` which did the trick. It effectively uses a single iptables rule which is far less expensive resource-wise. Starting with zero deny rules, it takes just over a minute to load all
+* Finally we discovered `ipset` which did the trick. It effectively uses a single iptables rule which is far less expensive resource-wise. Starting with zero deny rules, it takes about 1 minute to load more than 62k IP's:
 ```
 fwclient# time /usr/local/sbin/fw_update3.py
 
