@@ -17,6 +17,6 @@ Our goal is to create a database of known hostile IP addresses and distribute th
 
 In short, we programmatically create a real-time blacklist of hostile IP's which are automatically denied by clients.
 
-Next: [Architecture](https://github.com/raliw1/CSCI-6651/wiki/Architecture)
+Next: [Architecture](https://github.com/akona1/CSCI-6651/wiki/Architecture)
 
 
