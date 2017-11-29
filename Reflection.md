@@ -51,11 +51,5 @@ user	0m22.965s
 sys	0m29.620s
 ```
 
-
-
-
-
-
-
-
 * So we did get a get bogged down coding failed solutions but we believe that is a realistic scenario. Something we will all run into in the workforce. The goal is to fail fast, move on without getting too bogged down.
+* Ideally we would have liked to run client.py on a second VM on the internet but we verified by running the `client.py` and `update_fw.py` on VirtualBox VM's. A CentOS7 VM using 1gb/1cpu was easily able to load 27k IP's into the blacklist ipset. We added internal IP's and verified the blocks.
