@@ -17,8 +17,9 @@ To add an IP to the blacklist:
 ```
 # ipset add blacklist 192.168.56.104
 ```
+The update_fw.py fetches IP's from `/var/tmp/ip.db`, crafts the ipset command above for each IP and executes the command.
 
-To verify that the ipset blacklist is referenced:
+To verify that the ipset blacklist is referenced on the running ruleset:
 ```
 # iptables -L -n -v | grep blacklist
     0     0 DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0            match-set blacklist src
