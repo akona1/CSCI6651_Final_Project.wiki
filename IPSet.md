@@ -39,6 +39,6 @@ listening on enp0s8, link-type EN10MB (Ethernet), capture size 262144 bytes
 14:25:31.396232 IP 192.168.56.104.34478 > 192.168.56.109.http: Flags [S], seq 260257384, win 29200, options [mss 1460,sackOK,TS val 77967808 ecr 0,nop,wscale 7], length 0
 ```
 
-Note that all of the ipset rules were created programatically by fw_update3.py . We discovered ipset [here](https://forum.linode.com/viewtopic.php?t=13634&p=70521). Documentation can is located at [[http://www.firewalld.org/documentation/ipset/]]
+Note that all of the ipset rules were created programatically by fw_update3.py . We discovered ipset [here](https://forum.linode.com/viewtopic.php?t=13634&p=70521). Documentation is located at [[http://www.firewalld.org/documentation/ipset/]].
 
 Next: [Operation](https://github.com/akona1/CSCI6651_Final_Project/wiki/Operation)
