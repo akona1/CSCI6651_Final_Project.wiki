@@ -1,5 +1,7 @@
 ipset is a newish feature for Firewalld (released in v0.4). We tried using conventional block rules in iptables but these did not scale well beyond 20,000 or so rules. We had no issues once ipset was in place.
 
+ipset allows you to assign many IP or MAC addresses to a single rule. So instead of having a block rule for each hostile IP, we have a single rule that utilizes an ipset that we add addresses to.
+
 To enable the feature, create an IPv4 list, with initial hash size of 4096 and a 1-month timeout. We kept the 1-month timeout even though our IP database had ~2 months worth of denied addresses. 
 ```
 # ipset create blacklist hash:ip family inet hashsize 4096 timeout 4294967
@@ -37,6 +39,6 @@ listening on enp0s8, link-type EN10MB (Ethernet), capture size 262144 bytes
 14:25:31.396232 IP 192.168.56.104.34478 > 192.168.56.109.http: Flags [S], seq 260257384, win 29200, options [mss 1460,sackOK,TS val 77967808 ecr 0,nop,wscale 7], length 0
 ```
 
-Note that all of the ipset rules were created programatically by fw_update3.py . We discovered ipset [here](https://forum.linode.com/viewtopic.php?t=13634&p=70521).
+Note that all of the ipset rules were created programatically by fw_update3.py . We discovered ipset [here](https://forum.linode.com/viewtopic.php?t=13634&p=70521). Documentation can is located at [[http://www.firewalld.org/documentation/ipset/]]
 
 Next: [Operation](https://github.com/akona1/CSCI6651_Final_Project/wiki/Operation)
