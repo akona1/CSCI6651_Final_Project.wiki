@@ -26,6 +26,8 @@ To verify that the ipset blacklist is referenced on the running ruleset:
 ```
 
 Verified via tcpdump - incoming pkts are blocked w/o logging. In this case, no ICMP-reply is sent qne that no corresponding SYN-ACK is sent. The connections are simply ignored. Also, they are not logged to /var/log/messages either as this would consume resources on the client.
+
+Note that in this example, we are running server.py on 192.168.56.109 and added 192.168.56.104 to the blacklist:
 ```
 # tcpdump -n -i enp0s8 not port 22
 tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
