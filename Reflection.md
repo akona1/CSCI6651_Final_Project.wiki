@@ -7,7 +7,7 @@
 ## Reflection
 * We started off doing a wireless project using a Raspberry Pi 3 so lost a bit of time going down that road. We prototyped a device advertised an SSID, let users connect to it, then forwarded the connections on to the intended destination. Essentially a man-in-the-middle device. It worked and was fun but we we're not confident on creating a Python project around that. For one, we were forwarding to an SSID that required no auth so making that work on say the UNH campus could have been a challenge...
 * We ended up doing the dynamic firewall. We wanted to use real firewall denials which required us to spend a fair amount of time standing up a legit HoneyPot. We actually started out with (3) HoneyPots - one in AWS, one in Azure and the one in Digital Ocean. We pared it down to a single HoneyPot but it would have been interesting to compare the data.
-* We did get bogged down looking for an efficient method of dynamically adding the denial rules on the clients. Initially we had something like the following which used the firewall-cmd wrapper to add the denial rule.
+* We did get bogged down looking for an efficient method of dynamically adding the denial rules on the clients. Initially we had the following which used the firewall-cmd wrapper to add the denial rule.
 ```
 # read entries in db
 db = sqlite3.connect(mydb)
@@ -25,7 +25,7 @@ for row in c:
         os.system(addrule2)
 ```
 This fell apart when trying to add >20k denial rules. It took more than one second per IP to add.
-* We then tried something like
+* We then tried
 ```
 # open new drop.xml file ('w' deletes existing file)
 f = open('/usr/local/sbin/drop.xml', 'w')
