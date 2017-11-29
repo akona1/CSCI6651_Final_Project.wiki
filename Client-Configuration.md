@@ -1,8 +1,8 @@
 We installed and enabled Firewalld on the client hosts the same as the HoneyPot.
 
-Then we installed our Python program `client.py`. This program pulls the latest `ip.db` from the HoneyPot. We run this out of cron once an hour.
+Then we installed our Python program `client.py`. This program pulls the latest `ip.db` from the HoneyPot. We run this out of cron once an hour and stores the db at `/var/tmp/ip.db` .
 
-We then execute the program `fw_update3.py`. This program opens the database and for each IP listed executes:
+We then execute the program `update_fw.py`. This program opens the database and for each IP listed executes:
 ```
 ipset add blacklist IPADDR
 ```
