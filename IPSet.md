@@ -17,7 +17,7 @@ To add an IP to the blacklist:
 ```
 # ipset add blacklist 192.168.56.104
 ```
-The update_fw.py fetches IP's from `/var/tmp/ip.db`, crafts the ipset command above for each IP and executes the command.
+The program `update_fw.py` runs via cronjob on the client. It fetches IP's from `/var/tmp/ip.db`, crafts the ipset command above for each IP and executes the command.
 
 To verify that the ipset blacklist is referenced on the running ruleset:
 ```
