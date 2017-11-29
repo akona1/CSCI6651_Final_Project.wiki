@@ -2,7 +2,7 @@ ipset is a newish feature for Firewalld (released in v0.4). We tried using conve
 
 ipset allows you to assign many IP or MAC addresses to a single rule. So instead of having a block rule for each hostile IP, we have a single rule that utilizes an ipset that we add addresses to.
 
-To enable the feature, create an IPv4 list, with initial hash size of 4096 and a 1-month timeout. We kept the 1-month timeout even though our IP database had ~2 months worth of denied addresses. 
+To enable the feature, we create an IPv4 ipset called `blacklist`, with initial hash size of 4096 and a 1-month timeout. We kept the 1-month timeout even though our IP database had ~2 months worth of denied addresses. 
 ```
 # ipset create blacklist hash:ip family inet hashsize 4096 timeout 4294967
 ```
