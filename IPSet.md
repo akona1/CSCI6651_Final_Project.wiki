@@ -18,7 +18,7 @@ To add an IP to the blacklist:
 # ipset add blacklist 192.168.56.104
 ```
 
-To see the that the blacklist is referenced:
+To verify that the ipset blacklist is referenced:
 ```
 # iptables -L -n -v | grep blacklist
     0     0 DROP       all  --  *      *       0.0.0.0/0            0.0.0.0/0            match-set blacklist src
