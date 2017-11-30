@@ -9,4 +9,4 @@ ipset add blacklist IPADDR
 
 We had two previous versions of the fw_update.py program that used different methods to update Firewalld. Both proved to be ineffective when we reached more than 20k IP's to deny. The ipset feature of Firewalld appears to work rapidly and effectively.
 
-Next: [ipset notes](https://github.com/akona1/CSCI6651_Final_Project/wiki/ipset)
+Next: [IPSet notes](https://github.com/akona1/CSCI6651_Final_Project/wiki/ipset)
