@@ -76,9 +76,10 @@ $ sudo systemctl restart firewalld
 ```
 
 ## Denying an IP on the fly
-We ended up using ipset instead of this method but here's how to deny on IP on the fly:
+We initially used the following method for blocking an IP address using Firewalld:
 ```
-firewall-cmd --zone=drop --add-source=IPADDR/32
+# firewall-cmd --zone=drop --add-source=IPADDR/32
 ```
+We ended up using ipset instead of this method as it was much more robust.
 
 Next: [Client Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Client-Configuration)
