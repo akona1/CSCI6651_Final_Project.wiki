@@ -5,7 +5,7 @@
 Our solution consists of the following programs:
 
 |   Host   | Program Name    | Function                                                    |
-|:---------|:---------------:|:------------------------------------------------------------|
+|:---------|----------------:|:------------------------------------------------------------|
 | HoneyPot | `get_ips.sh`    | Fetches denials out of Firewalld log; creates input file    |
 | HoneyPot | `update_db.py`  | Reads input file and loads contents into SQLite DB          |
 | HoneyPot | `server.py`     | Fields socket connections from client and transfers DB file |
