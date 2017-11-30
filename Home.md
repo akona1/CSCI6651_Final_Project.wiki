@@ -7,9 +7,9 @@ There are many things you can do to properly harden a server that will be expose
 * Require users to use sudo to run privileged commands
 * Configure system logging and log rotation to capture all events, ideally log to a remote server
 * Disable all services except those necessary for the server to function
-* Use a firewall and place the server on a DMZ
+* Use a firewall and/or place the server on a DMZ
  
-Despite following these and other steps, a public server is still vulnerable to attack. If you are running a public web server, for example, you must allow access to TCP ports 80 and 443 for HTTP and HTTPS. Any weakness in your web software will be exploited. Is there a way to minimize your exposure to known hostile parties?
+Despite following these and other steps, a public server is still vulnerable to attack. If you are running a public web server, for example, you must allow access to TCP ports 80 and 443 for HTTP and HTTPS. Any weakness in your web software can be exploited. Is there a way to minimize your exposure to known hostile parties?
 
 Suppose you were to create a HoneyPot. A server that served no purpose and was not advertised in any way. No DNS entries to lead people there. Any traffic directed at this host was either by error or, more likely, by people or bots scanning the host for vulnerabilities. Running a HoneyPot and logging all connection attempts is an excellent way to harvest known hostile IP addresses.
 
