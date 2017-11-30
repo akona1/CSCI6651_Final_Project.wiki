@@ -39,6 +39,8 @@ and the output on the server side with `server.py` running in a terminal:
 
 ![server.py running in a terminal](https://raw.githubusercontent.com/akona1/CSCI6651_Final_Project/master/operation_server.png)
 
+67.205.131.5 is the Digital Ocean Droplet IP and 73.4.70.15 is my Comcast cable modem IP.
+
 The denials are not logged, just dropped. We can view the connection attempts by using a packet sniffer. Tcpdump on the client shows the following. Tests include pinging the client from a blocked host and also telnetting to port 80:
 ```
 # tcpdump -n -i enp0s8 not port 22
