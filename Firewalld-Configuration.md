@@ -80,6 +80,6 @@ We initially used the following method for blocking an IP address using Firewall
 ```
 # firewall-cmd --zone=drop --add-source=IPADDR/32
 ```
-We ended up using ipset instead of this method as it was much more robust.
+We ended up using ipset instead of this method as it was much more robust. This method is detailed [Here](https://github.com/akona1/CSCI6651_Final_Project/wiki/ipset)
 
 Next: [Client Configuration](https://github.com/akona1/CSCI6651_Final_Project/wiki/Client-Configuration)
