@@ -9,7 +9,7 @@ Our solution consists of the following programs:
 | HoneyPot | `get_ips.sh`    | Fetches denials out of Firewalld log; creates input file    |
 | HoneyPot | `update_db.py`  | Reads input file and loads contents into SQLite DB          |
 | HoneyPot | `server.py`     | Fields socket connections from client and transfers DB file |
-| Client   | `fw_update3.py` | Reads DB/creates and applies iptables deny rules            |
+| Client   | `update_fw.py`  | Reads DB/creates and applies iptables deny rules            |
 | Client   | `client.py`     | Fetches latest SQLite DB from HoneyPot                      |
 
 ## Program Details
