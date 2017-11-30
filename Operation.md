@@ -31,6 +31,14 @@ This updates the database which we store in `/var/tmp/ip.db` .
 
 Every hour, `client.py` executes on the client and copies the database to its own `/var/tmp` directory. Some thirty minutes later, this database is read and any IP's not already denied by Firewalld are added.
 
+Here is a screenshot when `client.py` is executed interactively:
+
+![client.py running](https://raw.githubusercontent.com/akona1/CSCI6651_Final_Project/master/operation_client.png)
+
+and the output on the server side with `server.py` running in a terminal:
+
+![server.py running in a terminal](https://raw.githubusercontent.com/akona1/CSCI6651_Final_Project/master/operation_server.png)
+
 The denials are not logged, just dropped. We can view the connection attempts by using a packet sniffer. Tcpdump on the client shows the following. Tests include pinging the client from a blocked host and also telnetting to port 80:
 ```
 # tcpdump -n -i enp0s8 not port 22
